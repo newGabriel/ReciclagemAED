@@ -6,6 +6,17 @@ project(reciclagem)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+option(ENABLE_SANITIZERS "Ativa AddressSanitizer e UndefinedBehaviorSanitizer" OFF)
+
+if(ENABLE_SANITIZERS)
+  add_compile_options(
+    -fsanitize=address,undefined
+    -fno-sanitize-recover=all
+    -fno-omit-frame-pointer
+  )
+  add_link_options(-fsanitize=address,undefined)
+endif()
+
 include(FetchContent)
 FetchContent_Declare(
   googletest

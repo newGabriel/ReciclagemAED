@@ -6,13 +6,13 @@ Para além de uma simples revisãpo do conteúdo de Algoritmos e estrutura de da
 
 ## Nível 0 — Preparação do ambiente
 
-- [ ] Configuração do CMake
-- [ ] Configuração do GoogleTest
-- [ ] Integração com CTest
+- [X] Configuração do CMake
+- [X] Configuração do GoogleTest
+- [X] Integração com CTest
 - [ ] Configuração do AddressSanitizer
 - [ ] Configuração do UndefinedBehaviorSanitizer
-- [ ] Configuração do Valgrind
-- [ ] Estrutura inicial do repositório
+- [X] Configuração do Valgrind
+- [X] Estrutura inicial do repositório
 
 ## Nível 1 — Estruturas lineares
 

@@ -5,6 +5,7 @@ project(reciclagem)
 # GoogleTest requires at least C++17
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 option(ENABLE_SANITIZERS "Ativa AddressSanitizer e UndefinedBehaviorSanitizer" OFF)
 
